@@ -35,7 +35,8 @@ CALL = (
 
 def main() -> int:
     text = CALL
-    # Gate self-check: 1-400 UTF-8 chars, not only whitespace, 2 sentences.
+    # Sanity gate before writing: entry must be 1-400 UTF-8 chars, non-blank,
+    # and contain at least two sentence-ending periods.
     encoded = text.encode("utf-8")
     if not (1 <= len(text) <= 400):
         print(f"entry length {len(text)} outside 1-400", file=sys.stderr)
