@@ -7,29 +7,36 @@ the call is authored from market facts verified on 8 Dec 2026 and baked
 into this program, so every run produces byte-identical output.
 
 Grounded facts (verified 8 Dec 2026, before authoring):
-- BTC ~$47,800 (CoinGecko, 8 Dec 2026), rebounding from Saturday's
-  ~$40,875 low after a quantum-computing scare and ~$4B of liquidations.
+- BTC $46,994 (CoinGecko, 8 Dec 2026 01:21 UTC), rebounding from
+  Saturday's $40,833 low (Binance daily low; Finnhub $40,832.87)
+  after a quantum-computing scare and $7B+ of liquidations on Dec 4-5.
 - FOMC decision Wednesday 9 Dec 2026, 19:00 UTC: a 25bp hike to
-  4.00-4.25% is almost fully priced; the dot plot and Chair Warsh's
-  19:30 UTC press conference carry the surprise.
+  4.00-4.25% is ~97% priced (CME FedWatch, 95-99% across reports
+  4-7 Dec); a hike priced that high is a confirmation, not a
+  catalyst. The dot plot and Chair Warsh's 19:30 UTC press
+  conference carry the surprise; over 40% favoured a 50bp move.
 - US CPI follows Thursday 10 Dec, 13:30 UTC.
-- Key levels: $50,000 is the round-number resistance / bullish trigger;
-  $45,000 is the round-number support under the rebound.
+- Key levels: $50,000 is the round-number resistance / bullish
+  trigger; $45,000 is the call's chosen invalidation level, not a
+  proven support base.
 
 The call commits to one direction (up, to $50,000), one catalyst
-(Wednesday's fully priced 25bp Fed hike clearing event risk), and one
-exact invalidation (BTC below $45,000).
+(Wednesday's as-expected FOMC decision clearing event risk -- a
+judgment, since a ~97%-priced hike proves nothing about direction),
+and one exact invalidation (BTC below $45,000).
 """
 
 import os
 import sys
 
 CALL = (
-    "Tomorrow BTC rallies to $50,000 as Wednesday's fully priced 25bp Fed "
-    "hike clears the event risk hanging over the oversold bounce from "
-    "Saturday's $40,875 low. "
-    "Invalid if BTC trades below $45,000 \u2014 a break of the rebound's "
-    "base kills the thesis."
+    "My call: BTC pushes to $50,000 after Wednesday's FOMC \u2014 the "
+    "25bp hike is ~97% priced, so it is a confirmation, not a catalyst; "
+    "an as-expected decision clears the event overhang on the bounce "
+    "from Saturday's $40,833 low, unless the dot plot or Warsh's "
+    "presser turns hawkish. "
+    "Invalid if BTC trades below $45,000 \u2014 losing that level breaks "
+    "the bounce's structure."
 )
 
 
