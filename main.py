@@ -7,14 +7,17 @@ the call is authored from market facts verified on 8 Dec 2026 and baked
 into this program, so every run produces byte-identical output.
 
 Grounded facts (verified 8 Dec 2026, before authoring):
-- BTC $46,994 (CoinGecko, 8 Dec 2026 01:21 UTC), rebounding from
-  Saturday's $40,833 low (Binance daily low; Finnhub $40,832.87)
-  after a quantum-computing scare and $7B+ of liquidations on Dec 4-5.
+- BTC $46,994 (CoinGecko simple price, 8 Dec 2026 ~01:21 UTC; 5-min
+  chart $46,974 at 01:20 UTC), rebounding from Saturday's $40,833
+  low (Finnhub daily low $40,832.87; Kraken $40,702.60 and Coinbase
+  $40,810.66 printed lower the same day) after a quantum-computing
+  scare and $7B+ of liquidations on Dec 4-5.
 - FOMC decision Wednesday 9 Dec 2026, 19:00 UTC: a 25bp hike to
-  4.00-4.25% is ~97% priced (CME FedWatch, 95-99% across reports
-  4-7 Dec); a hike priced that high is a confirmation, not a
-  catalyst. The dot plot and Chair Warsh's 19:30 UTC press
-  conference carry the surprise; over 40% favoured a 50bp move.
+  4.00-4.25% is ~97% priced (CME FedWatch: 97.8% on 25 Nov, 96.6-96.9%
+  on 4 Dec, 95.6% on 5 Dec 2026); a hike priced that high is a
+  confirmation, not a catalyst. The dot plot and Chair Warsh's 19:30
+  UTC press conference carry the surprise; over 40% favoured a 50bp
+  move.
 - US CPI follows Thursday 10 Dec, 13:30 UTC.
 - Key levels: $50,000 is the round-number resistance / bullish
   trigger; $45,000 is the call's chosen invalidation level, not a
